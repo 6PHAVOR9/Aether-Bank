@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Aether Bank - Cards</title>
+    <link rel="stylesheet" href="transfer.css" />
+  </head>
+  <body>
+    <header class="transfer-header">
+      <div class="header-back">
+        <button class="back-btn" onclick="window.location.href = 'dashboard.html'">← Back</button>
+        <div class="header-title">
+          <h1 class="page-title">Your Cards</h1>
+          <p class="page-subtitle">Manage your debit and credit cards</p>
+        </div>        <button id="darkModeToggle" class="theme-toggle" style="margin-left: auto;">🌙</button>      </div>
+    </header>
+
+    <main class="transfer-main">
+      <section class="transfer-section">
+        <h3 class="section-title">Pay with Card</h3>
+        
+        <form class="transferForm" id="cardPaymentForm">
+          <div class="input-group">
+            <label for="merchant">Merchant/Store Name</label>
+            <input
+              type="text"
+              id="merchant"
+              placeholder="Enter merchant name"
+              required
+            />
+          </div>
+
+          <div class="input-group">
+            <label for="cardPaymentAmount">Amount (£)</label>
+            <input
+              type="number"
+              id="cardPaymentAmount"
+              placeholder="Enter payment amount"
+              min="0.01"
+              step="0.01"
+              required
+            />
+          </div>
+
+          <button type="submit" class="transfer-btn">Pay with Card</button>
+        </form>
+      </section>
+
+      <section class="transfer-section">
+        <h3 class="section-title">Request New Card</h3>
+        
+        <form class="transferForm" id="cardForm">
+          <div class="input-group">
+            <label for="cardType">Card Type</label>
+            <select id="cardType" required>
+              <option value="">Select card type</option>
+              <option value="debit">Debit Card</option>
+              <option value="credit">Credit Card</option>
+            </select>
+          </div>
+
+          <div class="input-group">
+            <label for="cardDesign">Design</label>
+            <select id="cardDesign" required>
+              <option value="">Select design</option>
+              <option value="classic">Classic Gold</option>
+              <option value="premium">Platinum</option>
+              <option value="elite">Elite Titanium</option>
+            </select>
+          </div>
+
+          <button type="submit" class="transfer-btn">Request Card</button>
+        </form>
+      </section>
+
+      <section class="history-section">
+        <h3 class="section-title">Your Cards</h3>
+        
+        <div class="pinned-transaction">
+          <div class="history-amount pinned">
+            <div class="transaction-info">
+              <p class="transaction-title">Gold Debit Card 💳</p>
+              <div class="amount">
+                <span class="amount-value">**** **** **** 4892</span>
+                <span class="success">Active</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <ul class="transaction-list" id="cardsList"></ul>
+      </section>
+    </main>
+
+    <script src="payment-check.js"></script>
+    <script>captureAttemptedPage('cards.html');</script>
+    <script src="cards.js"></script>
+  </body>
+</html>

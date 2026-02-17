@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Aether Bank - Deposit</title>
+    <link rel="stylesheet" href="transfer.css" />
+  </head>
+  <body>
+    <header class="transfer-header">
+      <div class="header-back">
+        <button class="back-btn" onclick="window.location.href = 'dashboard.html'">← Back</button>
+        <div class="header-title">
+          <h1 class="page-title">Deposit Money</h1>
+          <p class="page-subtitle">Add funds to your account</p>
+        </div>
+        <button id="darkModeToggle" class="theme-toggle" style="margin-left: auto;">🌙</button>
+      </div>
+    </header>
+
+    <main class="transfer-main">
+      <section class="transfer-section">
+        <h3 class="section-title">Deposit Details</h3>
+        
+        <form class="transferForm" id="depositForm">
+          <div class="input-group">
+            <label for="depositAmount">Amount (£)</label>
+            <input
+              type="number"
+              id="depositAmount"
+              placeholder="Enter deposit amount"
+              min="0.01"
+              step="0.01"
+              required
+            />
+          </div>
+
+          <div class="input-group">
+            <label for="depositMethod">Deposit Method</label>
+            <select id="depositMethod" required>
+              <option value="">Select method</option>
+              <option value="check">Check Deposit</option>
+              <option value="transfer">Bank Transfer</option>
+              <option value="mobile">Mobile Deposit</option>
+            </select>
+          </div>
+
+          <button type="submit" class="transfer-btn">Deposit Funds</button>
+        </form>
+      </section>
+
+      <section class="history-section">
+        <h3 class="section-title">Recent Deposits</h3>
+        
+        <ul class="transaction-list" id="depositList"></ul>
+      </section>
+    </main>
+
+    <script src="payment-check.js"></script>
+    <script>captureAttemptedPage('deposit.html');</script>
+    <script src="deposit.js"></script>
+  </body>
+</html>

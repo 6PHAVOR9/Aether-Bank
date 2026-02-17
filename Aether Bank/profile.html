@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Aether Bank - Profile Settings</title>
+    <link rel="stylesheet" href="transfer.css" />
+  </head>
+  <body>
+    <header class="transfer-header">
+      <div class="header-back">
+        <button
+          class="back-btn"
+          onclick="window.location.href = 'dashboard.html'"
+        >
+          ← Back
+        </button>
+        <div class="header-title">
+          <h1 class="page-title">Profile & Settings</h1>
+          <p class="page-subtitle">Manage your account preferences</p>
+        </div>
+        <button
+          id="darkModeToggle"
+          class="theme-toggle"
+          style="margin-left: auto"
+        >
+          🌙
+        </button>
+      </div>
+    </header>
+
+    <main class="transfer-main">
+      <section class="transfer-section">
+        <h3 class="section-title">Personal Information</h3>
+
+        <form class="transferForm" id="profileForm">
+          <div class="input-group">
+            <label for="fullName">Full Name</label>
+            <input type="text" id="fullName" value="David Ammons" readonly />
+          </div>
+
+          <div class="input-group">
+            <label for="email">Email Address</label>
+            <input
+              type="email"
+              id="email"
+              placeholder="your.email@example.com"
+              required
+            />
+          </div>
+
+          <div class="input-group">
+            <label for="phone">Phone Number</label>
+            <input
+              type="tel"
+              id="phone"
+              placeholder="+1 (555) 000-0000"
+              required
+            />
+          </div>
+
+          <button type="submit" class="transfer-btn">Update Profile</button>
+        </form>
+      </section>
+
+      <section class="transfer-section">
+        <h3 class="section-title">Security Settings</h3>
+
+        <form class="transferForm" id="securityForm">
+          <div class="input-group">
+            <label for="oldPassword">Current Password</label>
+            <input
+              type="password"
+              id="oldPassword"
+              placeholder="Enter current password"
+              required
+            />
+          </div>
+
+          <div class="input-group">
+            <label for="newPassword">New Password</label>
+            <input
+              type="password"
+              id="newPassword"
+              placeholder="Enter new password"
+              required
+            />
+          </div>
+
+          <div class="input-group">
+            <label for="confirmPassword">Confirm Password</label>
+            <input
+              type="password"
+              id="confirmPassword"
+              placeholder="Confirm new password"
+              required
+            />
+          </div>
+
+          <button type="submit" class="transfer-btn">Change Password</button>
+        </form>
+      </section>
+
+      <section class="transfer-section">
+        <h3 class="section-title">Preferences</h3>
+
+        <form class="transferForm" id="preferencesForm">
+          <div class="input-group">
+            <label for="notifications">
+              <input type="checkbox" id="notifications" checked />
+              Email Notifications
+            </label>
+          </div>
+
+          <div class="input-group">
+            <label for="twoFactor">
+              <input type="checkbox" id="twoFactor" checked />
+              Two-Factor Authentication
+            </label>
+          </div>
+
+          <button type="submit" class="transfer-btn">Save Preferences</button>
+        </form>
+      </section>
+
+      <section class="transfer-section danger-zone">
+        <h3 class="section-title" style="color: #ff6b6b">Danger Zone</h3>
+
+        <button class="transfer-btn logout-btn" onclick="logout()">
+          Logout
+        </button>
+      </section>
+    </main>
+
+    <script src="payment-check.js"></script>
+    <script>
+      captureAttemptedPage("profile.html");
+    </script>
+    <script src="profile.js"></script>
+    <script>
+      function logout() {
+        if (confirm("Are you sure you want to logout?")) {
+          localStorage.removeItem("isPaid");
+          window.location.href = "index.html";
+        }
+      }
+    </script>
+  </body>
+</html>

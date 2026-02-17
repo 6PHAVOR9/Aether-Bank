@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Aether Bank Dashboard</title>
+    <link rel="stylesheet" href="index.css" />
+    <link rel="stylesheet" href="modal.css" />
+    <link rel="icon" href="aether-logo.png" type="image/png" />
+  </head>
+  <body>
+    <header class="dashboard-header">
+      <div class="header-left">
+        <h1 class="logo">Aether Bank</h1>
+        <p class="subtitle">Digital Banking Excellence</p>
+        <div class="dashboard-indicator" id="dashboardIndicator">
+          <span class="indicator-label">Your Dashboard</span>
+        </div>
+        <div class="subscription-indicator" id="subscriptionIndicator">
+          <span class="trial-badge">Free Trial Used</span>
+        </div>
+      </div>
+      <div class="header-right">
+        <div class="user-profile">
+          <div class="avatar">D</div>
+          <div class="user-info">
+            <p class="user-name">David</p>
+          </div>
+        </div>
+        <button id="darkModeToggle" class="theme-toggle">🌙</button>
+        <button id="logoutBtn" class="logout-btn">Logout</button>
+      </div>
+    </header>
+
+    <main class="dashboard-main">
+      <div class="balance-section">
+        <div class="balance-card">
+          <div class="balance-header">
+            <h3>Total Balance</h3>
+            <span class="balance-badge">Available</span>
+          </div>
+          <p class="balance-amount" id="balanceValue">£38,000,000</p>
+          <div class="balance-footer">
+            <span id="balanceToggle" class="eye show-balance">👁️ Show</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="quick-actions">
+        <h3 class="section-title">Quick Actions</h3>
+        <div class="actions-grid">
+          <button
+            class="action-btn"
+            onclick="window.location.href = 'transfer.html'"
+          >
+            <span class="btn-icon">💸</span>
+            <span class="btn-text">Transfer</span>
+          </button>
+          <button
+            class="action-btn"
+            onclick="window.location.href = 'deposit.html'"
+          >
+            <span class="btn-icon">💰</span>
+            <span class="btn-text">Deposit</span>
+          </button>
+          <button
+            class="action-btn"
+            onclick="window.location.href = 'withdraw.html'"
+          >
+            <span class="btn-icon">🏧</span>
+            <span class="btn-text">Withdraw</span>
+          </button>
+          <button
+            class="action-btn"
+            onclick="window.location.href = 'cards.html'"
+          >
+            <span class="btn-icon">💳</span>
+            <span class="btn-text">Cards</span>
+          </button>
+          <button
+            class="action-btn"
+            onclick="window.location.href = 'transactions.html'"
+          >
+            <span class="btn-icon">📊</span>
+            <span class="btn-text">History</span>
+          </button>
+          <button
+            class="action-btn"
+            onclick="window.location.href = 'profile.html'"
+          >
+            <span class="btn-icon">⚙️</span>
+            <span class="btn-text">Settings</span>
+          </button>
+        </div>
+      </div>
+    </main>
+
+    <script src="modal.js"></script>
+    <script src="index.js"></script>
+  </body>
+</html>

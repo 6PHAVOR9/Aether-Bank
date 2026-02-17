@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Aether Bank - Login</title>
+    <link rel="stylesheet" href="index.css" />
+    <link rel="stylesheet" href="modal.css" />
+    <link rel="icon" href="aether-logo.png" type="image/png" />
+  </head>
+  <body>
+    <div class="login-container">
+      <h2>Welcome</h2>
+      <p
+        style="
+          color: #b0b0d0;
+          max-width: 380px;
+          text-align: center;
+          margin-bottom: 12px;
+        "
+      >
+        Sign in with your Gmail to continue to Aether Bank dashboard.
+      </p>
+      <form id="loginForm" class="form-container">
+        <div class="input-group">
+          <label for="email">Gmail address</label>
+          <input type="email" id="email" placeholder="you@gmail.com" required />
+          <div id="savedEmails" class="saved-emails"></div>
+        </div>
+
+        <div class="input-group">
+          <label for="password">Password</label>
+          <div class="password-field">
+            <input
+              type="password"
+              id="password"
+              placeholder="Enter password"
+              required
+            />
+            <span onclick="togglePassword()" class="toggle-eye">👁️</span>
+          </div>
+        </div>
+        <button type="submit" class="l--btn">Continue</button>
+      </form>
+      <p style="color: #b0b0d0; font-size: 13px; margin-top: 12px">
+        Demo: use any password; email must be a Gmail address.
+      </p>
+      <p style="margin-top: 8px">
+        <a href="register.html" style="color: #ffd700">Create an account</a>
+      </p>
+    </div>
+
+    <script src="modal.js"></script>
+    <script src="index.js"></script>
+  </body>
+</html>

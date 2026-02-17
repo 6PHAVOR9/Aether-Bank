@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Aether Bank - Transfer</title>
+    <link rel="stylesheet" href="transfer.css" />
+  </head>
+  <body>
+    <header class="transfer-header">
+      <div class="header-back">
+        <button class="back-btn" onclick="window.location.href = 'dashboard.html'">← Back</button>
+        <div class="header-title">
+          <h1 class="page-title">Money Transfer</h1>
+          <p class="page-subtitle">Send money securely</p>
+        </div>
+        <button id="darkModeToggle" class="theme-toggle" style="margin-left: auto;">🌙</button>
+      </div>
+    </header>
+
+    <main class="transfer-main">
+      <section class="transfer-section">
+        <h3 class="section-title">New Transfer</h3>
+        
+        <form class="transferForm">
+          <div class="input-group">
+            <label for="accountNumber">Recipient Account Number</label>
+            <input
+              type="text"
+              id="accountNumber"
+              maxlength="12"
+              placeholder="Enter 12-digit account number"
+              required
+            />
+            <small id="recipientName" class="recipient-display"></small>
+          </div>
+
+          <div class="input-group">
+            <label for="amount">Amount (£)</label>
+            <input
+              type="number"
+              id="amount"
+              placeholder="Enter transfer amount"
+              min="0.01"
+              step="0.01"
+              required
+            />
+          </div>
+
+          <button type="submit" class="transfer-btn">Send Transfer</button>
+        </form>
+      </section>
+
+      <section class="history-section">
+        <h3 class="section-title">Recent Transactions</h3>
+        
+        <div class="pinned-transaction">
+          <div class="history-amount pinned">
+            <div class="transaction-info">
+              <p class="transaction-title">Transfer From Jennifer Maxwell <span class="pin-icon">📌</span></p>
+              <p class="amount">
+                <span class="amount-value">£38,000.00</span>
+                <span class="success">Successful</span>
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <ul class="transaction-list" id="historyList"></ul>
+      </section>
+    </main>
+
+    <script src="transfer.js"></script>
+  </body>
+</html>

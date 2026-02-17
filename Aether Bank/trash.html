@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Aether Bank - Trash</title>
+    <link rel="stylesheet" href="transfer.css" />
+    <link rel="stylesheet" href="modal.css" />
+  </head>
+  <body>
+    <header class="transfer-header">
+      <div class="header-back">
+        <button
+          class="back-btn"
+          onclick="window.location.href = 'transactions.html'"
+        >
+          ← Back
+        </button>
+        <div class="header-title">
+          <h1 class="page-title">Trash</h1>
+          <p class="page-subtitle">Deleted transactions (soft-deleted)</p>
+        </div>
+        <button
+          id="darkModeToggle"
+          class="theme-toggle"
+          style="margin-left: auto"
+        >
+          🌙
+        </button>
+      </div>
+    </header>
+
+    <main class="transfer-main">
+      <section class="history-section">
+        <h3 class="section-title">Trashed Transactions</h3>
+        <ul class="transaction-list" id="trashedTransactions"></ul>
+      </section>
+    </main>
+
+    <script src="modal.js"></script>
+    <script src="trash.js"></script>
+  </body>
+</html>

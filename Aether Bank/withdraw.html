@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Aether Bank - Withdraw</title>
+    <link rel="stylesheet" href="transfer.css" />
+  </head>
+  <body>
+    <header class="transfer-header">
+      <div class="header-back">
+        <button class="back-btn" onclick="window.location.href = 'dashboard.html'">← Back</button>
+        <div class="header-title">
+          <h1 class="page-title">Withdraw Money</h1>
+          <p class="page-subtitle">Cash withdrawal from your account</p>
+        </div>
+        <button id="darkModeToggle" class="theme-toggle" style="margin-left: auto;">🌙</button>
+      </div>
+    </header>
+
+    <main class="transfer-main">
+      <section class="transfer-section">
+        <h3 class="section-title">Withdrawal Details</h3>
+        
+        <form class="transferForm" id="withdrawForm">
+          <div class="input-group">
+            <label for="withdrawAmount">Amount (£)</label>
+            <input
+              type="number"
+              id="withdrawAmount"
+              placeholder="Enter withdrawal amount"
+              min="0.01"
+              step="0.01"
+              required
+            />
+          </div>
+
+          <div class="input-group">
+            <label for="withdrawMethod">Withdrawal Method</label>
+            <select id="withdrawMethod" required>
+              <option value="">Select method</option>
+              <option value="atm">ATM</option>
+              <option value="bank">Bank Transfer</option>
+              <option value="check">Check</option>
+            </select>
+          </div>
+
+          <button type="submit" class="transfer-btn">Withdraw Now</button>
+        </form>
+      </section>
+
+      <section class="history-section">
+        <h3 class="section-title">Recent Withdrawals</h3>
+        
+        <ul class="transaction-list" id="withdrawalList"></ul>
+      </section>
+    </main>
+
+    <script src="payment-check.js"></script>
+    <script>captureAttemptedPage('withdraw.html');</script>
+    <script src="withdraw.js"></script>
+  </body>
+</html>

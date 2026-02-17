@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Aether Bank - Payment Verification</title>
+    <link rel="stylesheet" href="transfer.css" />
+    <style>
+      .payment-container {
+        max-width: 600px;
+        margin: 0 auto;
+        padding: 40px 30px;
+      }
+
+      .payment-card {
+        background: linear-gradient(
+          135deg,
+          rgba(255, 215, 0, 0.1) 0%,
+          rgba(255, 183, 3, 0.05) 100%
+        );
+        border: 2px solid rgba(255, 215, 0, 0.2);
+        border-radius: 16px;
+        padding: 40px;
+        box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+        backdrop-filter: blur(10px);
+        text-align: center;
+      }
+
+      .payment-icon {
+        font-size: 60px;
+        margin-bottom: 20px;
+      }
+
+      .payment-heading {
+        font-size: 28px;
+        font-weight: 700;
+        color: #fff;
+        margin-bottom: 15px;
+      }
+
+      .payment-description {
+        font-size: 14px;
+        color: #b0b0d0;
+        margin-bottom: 30px;
+        line-height: 1.6;
+      }
+
+      .payment-amount {
+        font-size: 42px;
+        font-weight: 700;
+        background: linear-gradient(135deg, #ffd700, #ffb703);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        background-clip: text;
+        margin: 30px 0;
+      }
+
+      .payment-features {
+        text-align: left;
+        margin: 35px 0;
+        padding: 20px;
+        background: rgba(255, 215, 0, 0.05);
+        border-radius: 10px;
+      }
+
+      .payment-features li {
+        list-style: none;
+        margin: 12px 0;
+        padding-left: 25px;
+        position: relative;
+        font-size: 13px;
+        color: #b0b0d0;
+      }
+
+      .payment-features li:before {
+        content: "✓";
+        position: absolute;
+        left: 0;
+        color: #00ff66;
+        font-weight: bold;
+      }
+
+      .payment-btn {
+        width: 100%;
+        padding: 16px;
+        background: linear-gradient(135deg, #ffd700, #ffb703);
+        border: none;
+        border-radius: 10px;
+        color: #0a0a1a;
+        font-weight: 700;
+        font-size: 16px;
+        cursor: pointer;
+        transition: all 0.3s ease;
+        box-shadow: 0 8px 25px rgba(255, 215, 0, 0.3);
+        margin-top: 20px;
+      }
+
+      .payment-btn:hover {
+        transform: translateY(-3px);
+        box-shadow: 0 12px 35px rgba(255, 215, 0, 0.4);
+      }
+
+      .back-link {
+        margin-top: 20px;
+        text-align: center;
+      }
+
+      .back-link a {
+        color: #ffd700;
+        text-decoration: none;
+        font-size: 13px;
+        transition: all 0.3s ease;
+      }
+
+      .back-link a:hover {
+        opacity: 0.8;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="payment-container">
+      <div class="payment-card">
+        <div class="payment-icon">🔒</div>
+        <h1 class="payment-heading">Upgrade Required</h1>
+        <p class="payment-description">
+          Unlock full access to advanced banking features and account services
+        </p>
+
+        <div class="payment-amount">£20.00/mo</div>
+
+        <ul class="payment-features">
+          <li>Withdraw funds</li>
+          <li>Deposit checks</li>
+          <li>Card management</li>
+          <li>Transaction history</li>
+          <li>Profile settings</li>
+          <li>24/7 customer support</li>
+        </ul>
+
+        <button class="payment-btn" onclick="processPayment()">
+          Complete Payment
+        </button>
+
+        <div class="back-link">
+          <a href="dashboard.html">← Back to Dashboard</a>
+        </div>
+      </div>
+    </div>
+
+    <script src="payment.js"></script>
+  </body>
+</html>
